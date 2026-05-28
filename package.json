@@ -109,7 +109,7 @@
 		"serialize-javascript": "^7.0.4",
 		"xml2js": "^0.6.2",
 		"yauzl": "^3.2.1",
-		"tmp": "^0.2.5"
+		"tmp": "^0.2.7"
 	},
 	"__metadata": {
 		"id": "4a2df659-b302-45e0-aff3-b09ca8698fc1",
